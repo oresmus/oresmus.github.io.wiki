@@ -1,6 +1,6 @@
 Welcome to the oresmus.github.io wiki!
 
-Maybe you were looking for the [collaborative design wiki](xxx)?
+Maybe you were looking for the [collaborative design wiki](https://github.com/oresmus/collaborative-design-wiki/wiki)?
 
 Or perhaps for the associated [collaborative design blog](https://oresmus.github.io/)?
 
